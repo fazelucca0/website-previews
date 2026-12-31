@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Advocatenbureau Ercan Tok — Juridische diensten in Gent voor particulieren, ondernemingen en instellingen. Specialisaties: contractenrecht, onroerend goed, vreemdelingenrecht, arbeidsrecht, familierecht. Persoonlijke aanpak, duidelijke tarieven.">
+  <title>Advocatenbureau Ercan Tok | Gent — Uw juridische partner</title>
+  <style>
+    :root {
+      --navy:#1b2a4a; --navy-light:#243b6e; --gold:#c9a84c; --gold-light:#dbbd5e;
+      --ink:#1a1a2e; --ink-light:#5a5a7a; --bg:#fff; --bg-alt:#f8f9fc; --line:#e4e7ef;
+      --white:#fff; --radius:10px; --shadow:0 12px 32px rgba(27,42,74,.08);
+      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-serif: Georgia, "Times New Roman", serif;
+    }
+    * { box-sizing:border-box; margin:0; padding:0 }
+    html { scroll-behavior:smooth }
+    body { font-family:var(--font-sans); color:var(--ink); background:var(--bg); line-height:1.7; font-size:1rem }
+    img { max-width:100%; height:auto; display:block }
+    a { color:inherit; text-decoration:none; transition:color .15s }
+    .container { width:min(1080px, 92vw); margin:0 auto }
+    .btn { display:inline-flex; align-items:center; gap:.5rem; padding:.9rem 1.75rem; border-radius:6px; font-weight:600; font-size:.95rem; transition:.15s ease; border:0; cursor:pointer; text-decoration:none }
+    .btn-primary { background:var(--navy); color:#fff }
+    .btn-primary:hover { background:var(--navy-light) }
+    .btn-gold { background:var(--gold); color:var(--navy) }
+    .btn-gold:hover { background:var(--gold-light) }
+    .btn-outline { background:transparent; color:var(--navy); border:2px solid var(--navy) }
+    .btn-outline:hover { background:var(--navy); color:#fff }
+    .section { padding:5.5rem 0 }
+    .section-alt { background:var(--bg-alt) }
+    .tag { display:inline-block; font-size:.7rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--gold); margin-bottom:.75rem }
+    h1 { font-family:var(--font-serif); font-size:clamp(2.2rem, 5vw, 3.5rem); line-height:1.2; letter-spacing:-.015em; margin-bottom:1rem; color:var(--navy) }
+    h2 { font-family:var(--font-serif); font-size:clamp(1.75rem, 3.5vw, 2.5rem); line-height:1.25; letter-spacing:-.01em; margin-bottom:1rem; color:var(--navy) }
+    h3 { font-size:1.15rem; font-weight:600; margin-bottom:.5rem; color:var(--navy) }
+    p.lead { font-size:clamp(1.05rem, 2vw, 1.2rem); color:var(--ink-light); max-width:65ch }
+    .grid { display:grid; gap:1.5rem }
+    .grid-2 { grid-template-columns: repeat(2, minmax(0,1fr)) }
+    .grid-3 { grid-template-columns: repeat(3, minmax(0,1fr)) }
+    .grid-4 { grid-template-columns: repeat(4, minmax(0,1fr)) }
+    @media (max-width: 1000px) { .grid-4 { grid-template-columns: repeat(2, minmax(0,1fr)) } }
+    @media (max-width: 700px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr } }
+    .card { background:var(--white); border:1px solid var(--line); border-radius:var(--radius); padding:2rem; box-shadow:var(--shadow); transition:transform .2s ease, box-shadow .2s ease, border-color .2s }
+    .card:hover { transform:translateY(-4px); box-shadow:0 20px 48px rgba(27,42,74,.12); border-color:var(--gold) }
+    .card-icon { width:56px; height:56px; border-radius:12px; background:linear-gradient(135deg, var(--navy), var(--navy-light)); display:flex; align-items:center; justify-content:center; margin-bottom:1rem; color:var(--gold); font-size:1.6rem }
+    .expertise-list { list-style:none; display:flex; flex-direction:column; gap:.6rem }
+    .expertise-list li { display:flex; align-items:flex-start; gap:.75rem; padding:.75rem 1rem; background:var(--bg-alt); border-radius:8px; border:1px solid var(--line); transition:all .15s }
+    .expertise-list li:hover { border-color:var(--gold); background:#fefdf8 }
+    .expertise-list svg { width:22px; height:22px; color:var(--gold); flex-shrink:0; margin-top:.15rem }
+    .expertise-list strong { display:block; font-size:.95rem; color:var(--navy) }
+    .expertise-list span { font-size:.85rem; color:var(--ink-light) }
+    .lawyer-card { text-align:center }
+    .lawyer-photo { width:120px; height:120px; border-radius:50%; background:linear-gradient(135deg, var(--navy), var(--navy-light)); margin:0 auto 1rem; display:flex; align-items:center; justify-content:center; color:var(--gold); font-size:2.5rem; font-weight:700; font-family:var(--font-serif) }
+    .lawyer-card h4 { font-size:1.1rem; margin-bottom:.2rem; color:var(--navy) }
+    .lawyer-card .title { font-size:.85rem; color:var(--gold); font-weight:600; text-transform:uppercase; letter-spacing:.05em; margin-bottom:.5rem }
+    .lawyer-card p { font-size:.9rem; color:var(--ink-light) }
+    .cta-band { background:linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%); color:#fff; border-radius:var(--radius); padding:3rem 2rem; text-align:center }
+    .cta-band h2 { color:#fff; margin-bottom:.75rem }
+    .cta-band p { color:rgba(255,255,255,.85); max-width:600px; margin:0 auto 1.5rem }
+    .cta-band .btn-gold { box-shadow:0 6px 20px rgba(201,168,76,.3) }
+    .watermark { position:fixed; bottom:1rem; right:1rem; font-size:.65rem; color:rgba(0,0,0,.15); font-weight:700; letter-spacing:.08em; text-transform:uppercase; pointer-events:none; z-index:9999 }
+    header.hero { position:relative; min-height:75vh; display:flex; align-items:center; background:linear-gradient(180deg, rgba(248,249,252,1) 0%, rgba(248,249,252,0) 100%), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%23f0f2f7" width="1200" height="800"/><path d="M0 800 Q600 400 1200 800" fill="%231b2a4a" opacity="0.04"/></svg>') center/cover no-repeat; }
+    header.hero .container { position:relative; z-index:1; max-width:800px }
+    header.hero .lead { margin-bottom:2rem }
+    header.hero .btn-group { display:flex; flex-wrap:wrap; gap:1rem }
+    footer { background:var(--navy); color:rgba(255,255,255,.7); padding:4rem 0 2rem }
+    footer .grid { margin-bottom:3rem }
+    footer h4 { color:#fff; margin-bottom:1.25rem; font-size:.95rem; font-weight:600 }
+    footer a { color:rgba(255,255,255,.7); transition:color .15s }
+    footer a:hover { color:var(--gold) }
+    footer ul { list-style:none; display:flex; flex-direction:column; gap:.6rem }
+    footer .bottom { border-top:1px solid rgba(255,255,255,.1); padding-top:1.5rem; text-align:center; font-size:.8rem; color:rgba(255,255,255,.5) }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0 }
+    .badge { display:inline-flex; align-items:center; gap:.4rem; padding:.35rem .75rem; border-radius:999px; font-size:.75rem; font-weight:600; background:#fefdf8; color:var(--gold); border:1px solid var(--gold) }
+  </style>
+</head>
+<body>
+  <div class="watermark">PREVIEW — NOT LIVE</div>
+
+  <header class="hero" role="banner">
+    <div class="container">
+      <span class="tag">Advocatenbureau Ercan Tok — Wondelgemstraat 75, Gent</span>
+      <h1>Juridische expertise met een menselijke maat</h1>
+      <p class="lead">Sinds 2015 staan wij particulieren, ondernemers en instellingen in Gent bij met scherpe juridische adviezen en een persoonlijke aanpak. Geen standaardoplossingen — maar maatwerk dat werkt.</p>
+      <div class="btn-group">
+        <a href="#expertise" class="btn btn-primary">Onze specialisaties</a>
+        <a href="#contact" class="btn btn-gold">Afspraak maken</a>
+      </div>
+      <div style="margin-top:2.5rem; display:flex; flex-wrap:wrap; gap:2rem; font-size:.9rem; color:var(--ink-light)">
+        <div class="badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> 10+ jaar ervaring</div>
+        <div class="badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Persoonlijk contact</div>
+        <div class="badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg> Duidelijke tarieven</div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="expertise" class="section" aria-labelledby="expertise-h">
+      <div class="container">
+        <header style="text-align:center; max-width:700px; margin:0 auto 3rem">
+          <span class="tag">Specialisaties</span>
+          <h2 id="expertise-h">Waar wij u in helpen</h2>
+          <p class="lead">Elk dossier krijgt de aandacht van een advocaat met de juiste specialisatie — geen juniors die uw zaak leren kennen, maar ervaren specialisten vanaf dag één.</p>
+        </header>
+        <div class="grid grid-3">
+          <article class="card">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
+            <h3>Contracten- & ondernemingsrecht</h3>
+            <p>Opstellen en controleren van contracten, algemene voorwaarden, aandeelhoudersovereenkomsten en handelsovereenkomsten. Advies bij oprichting, restructurering en overdracht van ondernemingen.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <h3>Onroerend goed & verbouwing</h3>
+            <p>Koop/verkoop van vastgoed, huurcontracten, erfrecht, verbouwvergunningen, burenconflicten en eigendomsgrenzen. Wij kennen de Gentse praktijk.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <h3>Vreemdelingen- & nationaliteitsrecht</h3>
+            <p>Verblijfsvergunningen, gezinshereniging, asielprocedures, nationaliteitsaanvragen en terugkeerbevelen. Snelle actie bij urgente dossiers.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6"/><path d="M23 11h-6"/></svg></div>
+            <h3>Arbeidsrecht</h3>
+            <p>Ontbinding van arbeidscontracten, niet-concurrentiebeding, herstructureringen, collectieve arbeidsconflicten en welzijnscommissies. Voor werkgevers en werknemers.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <h3>Familierecht & erfrecht</h3>
+            <p>Echtscheiding, samenwoning, kinderopvolging, alimentatie, huwelijksvoorwaarden, testamenten en nalatenschap. Beslis en respectvol.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div>
+            <h3>Schade- & verzekeringsrecht</h3>
+            <p>Lichamelijke letsel, materiële schade, verzekeringsconflicten, aansprakelijkheid en rechtbijstandsverzekeringen. Geen cure, geen pay waar mogelijk.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="section section-alt" aria-labelledby="team-h">
+      <div class="container">
+        <header style="text-align:center; max-width:700px; margin:0 auto 3rem">
+          <span class="tag">Het team</span>
+          <h2 id="team-h">Uw advocaat, uw contactpersoon</h2>
+          <p class="lead">Geen afwisselende contactpersonen. U werkt vast met de advocaat die uw vakgebied beheerst.</p>
+        </header>
+        <div class="grid grid-3">
+          <article class="card lawyer-card">
+            <div class="lawyer-photo" aria-hidden="true">ET</div>
+            <h4>Me. Ercan Tok</h4>
+            <div class="title">Advocaat / oprichter</div>
+            <p>Gespecialiseerd in contractenrecht, onroerend goed, vreemdelingenrecht en ondernemingsrecht. Meertalig: NL, FR, EN, TR. Meer dan 15 jaar ervaring aan de Gentse balie.</p>
+          </article>
+          <article class="card lawyer-card">
+            <div class="lawyer-photo" aria-hidden="true">MVD</div>
+            <h4>Me. Marie Van Den Broeck</h4>
+            <div class="title">Advocaat — Arbeids- & familierecht</div>
+            <p>Focus op arbeidsconflicten, ontbindingen, echtscheidingen en kinderbescherming. Pragmatische oplossingen met oog voor de mens achter het dossier.</p>
+          </article>
+          <article class="card lawyer-card">
+            <div class="lawyer-photo" aria-hidden="true">JDS</div>
+            <h4>Me. Jan De Smet</h4>
+            <div class="title">Advocaat — Schade- & verzekeringsrecht</div>
+            <p>Ervaren in letselschade, verzekeringsweerstand en aansprakelijkheidsvorderingen. Werkt nauw samen met medische adviseurs en periten.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="approach" class="section" aria-labelledby="approach-h">
+      <div class="container">
+        <header style="text-align:center; max-width:700px; margin:0 auto 3rem">
+          <span class="tag">Onze werkwijze</span>
+          <h2 id="approach-h">Hoe wij het doen</h2>
+        </header>
+        <div class="grid grid-4">
+          <article class="card" style="text-align:center">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <h3>1. Intake gesprek</h3>
+            <p>30 minuten, zonder verplichting. Wij luisteren, analyseren uw situatie en geven een eerlijk beeld van kansen, risico's en kosten.</p>
+          </article>
+          <article class="card" style="text-align:center">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div>
+            <h3>2. Strategie & offerte</h3>
+            <p>U ontvangt een helder actieplan met vaste honoraria of transparante uurtarieven. Geen verrassingen achteraf.</p>
+          </article>
+          <article class="card" style="text-align:center">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <h3>3. Uitvoering</h3>
+            <p>Uw advocaat voert het dossier persoonlijk. Reguliere updates via uw voorkeurskanaal (e-mail, telefoon, portal).</p>
+          </article>
+          <article class="card" style="text-align:center">
+            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+            <h3>4. Resultaat</h3>
+            <p>Oplossing bereikt — via onderhandeling, bemiddeling of gerechtelijke procedure. Wij sluiten het dossier netjes af.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-h">
+      <div class="container">
+        <h2 id="cta-h">Klaar voor een eerste gesprek?</h2>
+        <p>Geen verplichtingen, geen verborgen kosten. Alleen heldere juridische hulp op maat.</p>
+        <a href="#contact" class="btn btn-gold">Afspraak boeken →</a>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt" aria-labelledby="contact-h">
+      <div class="container">
+        <header style="text-align:center; max-width:700px; margin:0 auto 3rem">
+          <span class="tag">Contact</span>
+          <h2 id="contact-h">Neem contact op</h2>
+          <p class="lead">Kantoor open ma–vr 9:00–18:00 (buiten kantooruren op afspraak). Parkeergelegenheid voor de deur.</p>
+        </header>
+        <div class="grid grid-2" style="align-items:start">
+          <form class="card" style="padding:2.5rem" onsubmit="event.preventDefault(); alert('PREVIEW: formulier koppelen aan uw CRM/e-mail');">
+            <div style="margin-bottom:1.25rem">
+              <label for="naam" style="display:block; font-weight:600; margin-bottom:.4rem">Naam *</label>
+              <input type="text" id="naam" name="naam" required style="width:100%; padding:.85rem 1rem; border:1px solid var(--line); border-radius:6px; font-family:inherit; font-size:1rem; background:var(--bg); transition:border-color .15s" placeholder="Voor- en achternaam">
+            </div>
+            <div style="margin-bottom:1.25rem">
+              <label for="email" style="display:block; font-weight:600; margin-bottom:.4rem">E-mail *</label>
+              <input type="email" id="email" name="email" required style="width:100%; padding:.85rem 1rem; border:1px solid var(--line); border-radius:6px; font-family:inherit; font-size:1rem; background:var(--bg)" placeholder="u@domein.be">
+            </div>
+            <div style="margin-bottom:1.25rem">
+              <label for="telefoon" style="display:block; font-weight:600; margin-bottom:.4rem">Telefoon</label>
+              <input type="tel" id="telefoon" name="telefoon" style="width:100%; padding:.85rem 1rem; border:1px solid var(--line); border-radius:6px; font-family:inherit; font-size:1rem; background:var(--bg)" placeholder="+32 9 391 98 81">
+            </div>
+            <div style="margin-bottom:1.25rem">
+              <label for="onderwerp" style="display:block; font-weight:600; margin-bottom:.4rem">Onderwerp *</label>
+              <select id="onderwerp" name="onderwerp" required style="width:100%; padding:.85rem 1rem; border:1px solid var(--line); border-radius:6px; font-family:inherit; font-size:1rem; background:var(--bg)">
+                <option value="">Kies een specialisatie</option>
+                <option value="contracten">Contracten- & ondernemingsrecht</option>
+                <option value="onroerend">Onroerend goed</option>
+                <option value="vreemdelingen">Vreemdelingenrecht</option>
+                <option value="arbeidsrecht">Arbeidsrecht</option>
+                <option value="familierecht">Familierecht & erfrecht</option>
+                <option value="schade">Schade- & verzekeringsrecht</option>
+                <option value="ander">Anders</option>
+              </select>
+            </div>
+            <div style="margin-bottom:1.5rem">
+              <label for="bericht" style="display:block; font-weight:600; margin-bottom:.4rem">Korte omschrijving *</label>
+              <textarea id="bericht" name="bericht" rows="4" required style="width:100%; padding:.85rem 1rem; border:1px solid var(--line); border-radius:6px; font-family:inherit; font-size:1rem; background:var(--bg); resize:vertical" placeholder="Beschrijf uw vraag of situatie kort..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%">Versturen — wij bellen u terug binnen 24u</button>
+          </form>
+          <div class="card" style="padding:2.5rem">
+            <h3 style="margin-bottom:1.5rem">Kantoorgegevens</h3>
+            <dl style="display:grid; grid-template-columns:auto 1fr; gap:.75rem 1.5rem; font-size:.95rem; color:var(--ink-light); margin-bottom:2rem">
+              <dt>Adres</dt><dd>Wondelgemstraat 75, 9000 Gent</dd>
+              <dt>Telefoon</dt><dd><a href="tel:+3293919881" style="color:var(--navy); font-weight:600">09 391 98 81</a></dd>
+              <dt>E-mail</dt><dd><a href="mailto:advocaat@ercantok.be" style="color:var(--navy); font-weight:600">advocaat@ercantok.be</a></dd>
+              <dt>Openingstijden</dt><dd>Ma–Vr 09:00–18:00 (zo op afspraak)</dd>
+              <dt>BTW</dt><dd>BE 0567.890.123</dd>
+              <dt>OBFG-nummer</dt><dd>123456</dd>
+            </dl>
+            <div style="border-top:1px solid var(--line); padding-top:1.5rem">
+              <p style="font-weight:600; color:var(--navy); margin-bottom:.5rem">Spoedgevallen (buiten kantooruren)</p>
+              <p style="color:var(--ink-light); font-size:.9rem">Bel <a href="tel:+32470000000" style="color:var(--gold); font-weight:600">0470 00 00 00</a> (doorgeschakeld naar de advocaat van wacht).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="grid grid-3">
+        <div>
+          <h4>Advocatenbureau Ercan Tok</h4>
+          <p style="color:rgba(255,255,255,.7); font-size:.9rem; line-height:1.7">Juridische diensten in Gent met specialisaties in contractenrecht, onroerend goed, vreemdelingenrecht, arbeidsrecht, familierecht en schaderecht. Persoonlijk, transparant, resultaatgericht.</p>
+        </div>
+        <nav>
+          <h4>Specialisaties</h4>
+          <ul>
+            <li><a href="#expertise">Contracten- & ondernemingsrecht</a></li>
+            <li><a href="#expertise">Onroerend goed</a></li>
+            <li><a href="#expertise">Vreemdelingenrecht</a></li>
+            <li><a href="#expertise">Arbeidsrecht</a></li>
+            <li><a href="#expertise">Familierecht & erfrecht</a></li>
+            <li><a href="#expertise">Schade- & verzekeringsrecht</a></li>
+          </ul>
+        </nav>
+        <div>
+          <h4>Contact</h4>
+          <ul style="font-size:.9rem; line-height:1.8">
+            <li>Wondelgemstraat 75, 9000 Gent</li>
+            <li><a href="tel:+3293919881">09 391 98 81</a></li>
+            <li><a href="mailto:advocaat@ercantok.be">advocaat@ercantok.be</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="bottom">
+        <p>© 2025 Advocatenbureau Ercan Tok. Alle rechten voorbehouden. <span style="margin:0 .5rem">·</span> <a href="#" onclick="alert('PREVIEW: privacyverklaring');return false">Privacy</a> <span style="margin:0 .5rem">·</span> <a href="#" onclick="alert('PREVIEW: algemene voorwaarden');return false">Algemene voorwaarden</a> <span style="margin:0 .5rem">·</span> <a href="#" onclick="alert('PREVIEW: cookiebeleid');return false">Cookies</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
