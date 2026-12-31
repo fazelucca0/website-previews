@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Website Previews</title>
+<style>
+:root{--ink:#1a1a2e;--line:#e2e8f0;--bg:#f8fafc;--accent:#0d9488}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:3rem 1.5rem}
+.container{max-width:800px;margin:0 auto}
+h1{font-size:2rem;margin-bottom:.5rem}
+p.sub{color:#64748b;margin-bottom:2.5rem}
+.grid{display:grid;gap:1rem}
+.card{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.5rem;text-decoration:none;color:inherit;transition:.15s;box-shadow:0 4px 12px rgba(0,0,0,.04)}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.08);border-color:var(--accent)}
+.card h2{font-size:1.2rem;margin-bottom:.25rem}
+.card p{color:#64748b;font-size:.9rem}
+.badge{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:.4rem}
+footer{margin-top:3rem;color:#94a3b8;font-size:.8rem;text-align:center}
+</style>
+</head>
+<body>
+<div class="container">
+<span class="badge">PREVIEW PORTAL</span>
+<h1>Website Redesign Previews</h1>
+<p class="sub">Kies een voorbeeld om te bekijken. Elk is een concept — nog niet live op een eigen domein.</p>
+<div class="grid">
+<a class="card" href="asmin/">
+<span class="badge">Horeca</span>
+<h2>Asmin</h2>
+<p>Nieuwe website — Antwerpsesteenweg 326, Gent. Menu, route, online bestellen.</p>
+</a>
+<a class="card" href="ercan-tok/">
+<span class="badge"> advocaat</span>
+<h2>Advocatenbureau Ercan Tok</h2>
+<p>Redesign — Wondelgemstraat 75, Gent. Veilig, snel, mobiel-vriendelijk.</p>
+</a>
+<a class="card" href="vanhoutte-aerens/">
+<span class="badge">Advocatenkantoor</span>
+<h2>Advocaten Vanhoutte - Aerens</h2>
+<p>Redesign — Derbystraat 49B, Gent. 25+ jaar ervaring, professionele uitstraling.</p>
+</a>
+</div>
+<footer>Concept previews — eigendom van de ontwikkelaar tot akkoord.</footer>
+</div>
+</body>
+</html>
