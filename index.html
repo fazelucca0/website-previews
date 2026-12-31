@@ -3,46 +3,55 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Website Previews</title>
+<title>Website Previews - Gent</title>
 <style>
-:root{--ink:#1a1a2e;--line:#e2e8f0;--bg:#f8fafc;--accent:#0d9488}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding:3rem 1.5rem}
-.container{max-width:800px;margin:0 auto}
-h1{font-size:2rem;margin-bottom:.5rem}
-p.sub{color:#64748b;margin-bottom:2.5rem}
-.grid{display:grid;gap:1rem}
-.card{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.5rem;text-decoration:none;color:inherit;transition:.15s;box-shadow:0 4px 12px rgba(0,0,0,.04)}
-.card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.08);border-color:var(--accent)}
-.card h2{font-size:1.2rem;margin-bottom:.25rem}
-.card p{color:#64748b;font-size:.9rem}
-.badge{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:.4rem}
-footer{margin-top:3rem;color:#94a3b8;font-size:.8rem;text-align:center}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,-apple-system,sans-serif;background:#f8fafc;color:#1e293b;line-height:1.6;padding:60px 20px}
+.container{max-width:900px;margin:0 auto}
+h1{font-size:2.5rem;margin-bottom:.5rem;text-align:center}
+.subtitle{text-align:center;color:#64748b;margin-bottom:3rem;font-size:1.1rem}
+.grid{display:grid;gap:1.5rem}
+.card{display:block;background:#fff;border:2px solid #e2e8f0;border-radius:12px;padding:2rem;text-decoration:none;color:inherit;transition:.2s;box-shadow:0 4px 12px rgba(0,0,0,.04)}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(0,0,0,.1);border-color:#0d9488}
+.badge{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.4rem .8rem;border-radius:20px;margin-bottom:1rem}
+.badge-food{background:#fef3c7;color:#92400e}
+.badge-law-modern{background:#dbeafe;color:#1e40af}
+.badge-law-classic{background:#f3e8ff;color:#6b21a8}
+.card h2{font-size:1.5rem;margin-bottom:.5rem}
+.card p{color:#64748b;font-size:.95rem}
+footer{text-align:center;margin-top:4rem;color:#94a3b8;font-size:.9rem}
 </style>
 </head>
 <body>
 <div class="container">
-<span class="badge">PREVIEW PORTAL</span>
 <h1>Website Redesign Previews</h1>
-<p class="sub">Kies een voorbeeld om te bekijken. Elk is een concept — nog niet live op een eigen domein.</p>
+<p class="subtitle">Drie concept-ontwerpen — nog niet live op eigen domeinen</p>
+
 <div class="grid">
+
 <a class="card" href="asmin/">
-<span class="badge">Horeca</span>
+<span class="badge badge-food">Horeca</span>
 <h2>Asmin</h2>
-<p>Nieuwe website — Antwerpsesteenweg 326, Gent. Menu, route, online bestellen.</p>
+<p>Antwerpsesteenweg 326, Gent — Turkse specialiteiten. Menu, foto's, route en openingstijden.</p>
 </a>
+
 <a class="card" href="ercan-tok/">
-<span class="badge"> advocaat</span>
+<span class="badge badge-law-modern">Advocatenkantoor (Modern)</span>
 <h2>Advocatenbureau Ercan Tok</h2>
-<p>Redesign — Wondelgemstraat 75, Gent. Veilig, snel, mobiel-vriendelijk.</p>
+<p>Wondelgemstraat 75, Gent — Moderne, strakke uitstraling. Focus op specialisaties en team.</p>
 </a>
+
 <a class="card" href="vanhoutte-aerens/">
-<span class="badge">Advocatenkantoor</span>
+<span class="badge badge-law-classic">Advocatenkantoor (Klassiek)</span>
 <h2>Advocaten Vanhoutte - Aerens</h2>
-<p>Redesign — Derbystraat 49B, Gent. 25+ jaar ervaring, professionele uitstraling.</p>
+<p>Derbystraat 49B, Gent — Traditionele, klassieke stijl. Elegante typografie, formele uitstraling.</p>
 </a>
+
 </div>
-<footer>Concept previews — eigendom van de ontwikkelaar tot akkoord.</footer>
+
+<footer>
+<p>Concept-previews — eigendom van de ontwikkelaar tot akkoord.</p>
+</footer>
 </div>
 </body>
 </html>

@@ -1,318 +1,257 @@
 ﻿<!DOCTYPE html>
 <html lang="nl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Advocaten Vanhoutte - Aerens | Gent. Ervaren advocaten in contractenrecht, onroerend goed, erfrecht, familierecht, arbeidsrecht en schadeclaims. Persoonlijke aanpak, duidelijke tarieven, since 1998.">
-  <title>Advocaten Vanhoutte - Aerens | Gent — Juridisch advies op maat</title>
-  <style>
-    :root {
-      --dark:#0f172a; --dark-light:#1e293b; --accent:#d4a843; --accent-light:#e8c56d;
-      --ink:#1e1e2f; --ink-light:#64748b; --bg:#fff; --bg-alt:#f8fafc; --line:#e2e8f0;
-      --white:#fff; --radius:8px; --shadow:0 10px 30px rgba(15,23,42,.07);
-      --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      --font-serif: "Merriweather", Georgia, "Times New Roman", serif;
-    }
-    * { box-sizing:border-box; margin:0; padding:0 }
-    html { scroll-behavior:smooth }
-    body { font-family:var(--font-sans); color:var(--ink); background:var(--bg); line-height:1.7; font-size:1rem }
-    img { max-width:100%; height:auto; display:block }
-    a { color:inherit; text-decoration:none; transition:color .15s }
-    .container { width:min(1080px, 92vw); margin:0 auto }
-    .btn { display:inline-flex; align-items:center; gap:.5rem; padding:.9rem 1.75rem; border-radius:6px; font-weight:600; font-size:.95rem; transition:.15s ease; border:0; cursor:pointer; text-decoration:none }
-    .btn-primary { background:var(--dark); color:#fff }
-    .btn-primary:hover { background:var(--dark-light) }
-    .btn-accent { background:var(--accent); color:var(--dark) }
-    .btn-accent:hover { background:var(--accent-light) }
-    .btn-outline { background:transparent; color:var(--dark); border:2px solid var(--dark) }
-    .btn-outline:hover { background:var(--dark); color:#fff }
-    .section { padding:5.5rem 0 }
-    .section-alt { background:var(--bg-alt) }
-    .tag { display:inline-block; font-size:.7rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); margin-bottom:.75rem }
-    h1 { font-family:var(--font-serif); font-size:clamp(2.2rem, 5vw, 3.5rem); line-height:1.2; letter-spacing:-.015em; margin-bottom:1rem; color:var(--dark) }
-    h2 { font-family:var(--font-serif); font-size:clamp(1.75rem, 3.5vw, 2.5rem); line-height:1.25; letter-spacing:-.01em; margin-bottom:1rem; color:var(--dark) }
-    h3 { font-size:1.15rem; font-weight:600; margin-bottom:.5rem; color:var(--dark) }
-    p.lead { font-size:clamp(1.05rem, 2vw, 1.2rem); color:var(--ink-light); max-width:65ch }
-    .grid { display:grid; gap:1.5rem }
-    .grid-2 { grid-template-columns: repeat(2, minmax(0,1fr)) }
-    .grid-3 { grid-template-columns: repeat(3, minmax(0,1fr)) }
-    .grid-4 { grid-template-columns: repeat(4, minmax(0,1fr)) }
-    @media (max-width: 1000px) { .grid-4 { grid-template-columns: repeat(2, minmax(0,1fr)) } }
-    @media (max-width: 700px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr } }
-    .card { background:var(--white); border:1px solid var(--line); border-radius:var(--radius); padding:2rem; box-shadow:var(--shadow); transition:transform .2s ease, box-shadow .2s ease, border-color .2s }
-    .card:hover { transform:translateY(-4px); box-shadow:0 20px 48px rgba(15,23,42,.1); border-color:var(--accent) }
-    .card-icon { width:56px; height:56px; border-radius:12px; background:linear-gradient(135deg, var(--dark), var(--dark-light)); display:flex; align-items:center; justify-content:center; margin-bottom:1rem; color:var(--accent); font-size:1.6rem }
-    .expertise-list { list-style:none; display:flex; flex-direction:column; gap:.6rem }
-    .expertise-list li { display:flex; align-items:flex-start; gap:.75rem; padding:.75rem 1rem; background:var(--bg-alt); border-radius:8px; border:1px solid var(--line); transition:all .15s }
-    .expertise-list li:hover { border-color:var(--accent); background:#fefdf8 }
-    .expertise-list svg { width:22px; height:22px; color:var(--accent); flex-shrink:0; margin-top:.15rem }
-    .expertise-list strong { display:block; font-size:.95rem; color:var(--dark) }
-    .expertise-list span { font-size:.85rem; color:var(--ink-light) }
-    .lawyer-card { text-align:center }
-    .lawyer-photo { width:130px; height:130px; border-radius:50%; background:linear-gradient(135deg, var(--dark), var(--dark-light)); margin:0 auto 1rem; display:flex; align-items:center; justify-content:center; color:var(--accent); font-size:2.5rem; font-weight:700; font-family:var(--font-serif) }
-    .lawyer-card h4 { font-size:1.1rem; margin-bottom:.2rem; color:var(--dark) }
-    .lawyer-card .title { font-size:.85rem; color:var(--accent); font-weight:600; text-transform:uppercase; letter-spacing:.05em; margin-bottom:.5rem }
-    .lawyer-card p { font-size:.9rem; color:var(--ink-light) }
-    .cta-band { background:linear-gradient(135deg, var(--dark) 0%, var(--dark-light) 100%); color:#fff; border-radius:var(--radius); padding:3rem 2rem; text-align:center }
-    .cta-band h2 { color:#fff; margin-bottom:.75rem }
-    .cta-band p { color:rgba(255,255,255,.85); max-width:600px; margin:0 auto 1.5rem }
-    .cta-band .btn-accent { box-shadow:0 6px 20px rgba(212,168,67,.3) }
-    .watermark { position:fixed; bottom:1rem; right:1rem; font-size:.65rem; color:rgba(0,0,0,.15); font-weight:700; letter-spacing:.08em; text-transform:uppercase; pointer-events:none; z-index:9999 }
-    header.hero { position:relative; min-height:75vh; display:flex; align-items:center; background:linear-gradient(180deg, rgba(248,250,252,1) 0%, rgba(248,250,252,0) 100%), url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%23f1f5f9" width="1200" height="800"/><path d="M0 800 Q600 400 1200 800" fill="%230f172a" opacity="0.03"/></svg>') center/cover no-repeat; }
-    header.hero .container { position:relative; z-index:1; max-width:800px }
-    header.hero .lead { margin-bottom:2rem }
-    header.hero .btn-group { display:flex; flex-wrap:wrap; gap:1rem }
-    footer { background:var(--dark); color:rgba(255,255,255,.7); padding:4rem 0 2rem }
-    footer .grid { margin-bottom:3rem }
-    footer h4 { color:#fff; margin-bottom:1.25rem; font-size:.95rem; font-weight:600 }
-    footer a { color:rgba(255,255,255,.7); transition:color .15s }
-    footer a:hover { color:var(--accent) }
-    footer ul { list-style:none; display:flex; flex-direction:column; gap:.6rem }
-    footer .bottom { border-top:1px solid rgba(255,255,255,.1); padding-top:1.5rem; text-align:center; font-size:.8rem; color:rgba(255,255,255,.5) }
-    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0 }
-    .badge { display:inline-flex; align-items:center; gap:.4rem; padding:.35rem .75rem; border-radius:999px; font-size:.75rem; font-weight:600; background:#fefdf8; color:var(--accent); border:1px solid var(--accent) }
-    .stat-bar { display:grid; grid-template-columns: repeat(4, 1fr); gap:1rem; margin-top:3rem }
-    .stat { text-align:center; padding:1.5rem; background:var(--white); border:1px solid var(--line); border-radius:var(--radius) }
-    .stat-number { font-family:var(--font-serif); font-size:2.5rem; font-weight:700; color:var(--dark); line-height:1 }
-    .stat-label { font-size:.85rem; color:var(--ink-light); text-transform:uppercase; letter-spacing:.05em; margin-top:.4rem }
-    @media (max-width: 700px) { .stat-bar { grid-template-columns: repeat(2, 1fr) } }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advocaten Vanhoutte - Aerens | Gent</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,'Times New Roman',serif;color:#2c2c2c;line-height:1.8;background:#fafaf8}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+
+.masthead{background:#0f172a;color:#fff;padding:120px 20px 100px;text-align:center;border-bottom:4px solid #d4a843}
+.masthead h1{font-size:3rem;margin-bottom:1rem;font-weight:400;letter-spacing:1px}
+.masthead .tagline{font-size:1.3rem;color:#d4a843;font-style:italic;margin-bottom:2rem}
+.masthead p{font-size:1.1rem;max-width:700px;margin:0 auto 2.5rem;color:#cbd5e1}
+.premium-btn{display:inline-block;padding:16px 45px;background:#d4a843;color:#0f172a;text-decoration:none;font-weight:600;font-family:system-ui,sans-serif;border-radius:2px;transition:.2s;font-size:1rem;text-transform:uppercase;letter-spacing:1px}
+.premium-btn:hover{background:#e8c56d}
+
+.credentials{background:#fff;padding:60px 20px;border-bottom:1px solid #e2e8f0}
+.credentials-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:3rem;text-align:center}
+.credential h3{font-size:2.5rem;color:#0f172a;margin-bottom:.5rem;font-weight:400}
+.credential p{color:#64748b;font-size:.95rem;font-family:system-ui,sans-serif}
+
+.section{padding:80px 20px}
+.section h2{font-size:2.5rem;text-align:center;margin-bottom:1rem;font-weight:400;color:#0f172a}
+.section .subtitle{text-align:center;color:#64748b;font-size:1.1rem;margin-bottom:4rem;font-style:italic}
+
+.practice-areas{background:#fff}
+.practice-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:0}
+.practice-item{padding:3rem 2.5rem;border:1px solid #e2e8f0;margin:-1px 0 0 -1px;transition:.2s}
+.practice-item:hover{background:#f8fafc;box-shadow:0 4px 12px rgba(0,0,0,.05)}
+.practice-item h3{font-size:1.4rem;margin-bottom:1rem;color:#0f172a;font-weight:400}
+.practice-item p{color:#475569;font-size:1rem;line-height:1.7}
+
+.partners{background:#0f172a;color:#fff}
+.partners h2{color:#fff}
+.partners .subtitle{color:#94a3b8}
+.partner-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:3rem;margin-top:3rem}
+.partner{text-align:center;padding:2.5rem;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.1);border-radius:4px}
+.partner img{width:140px;height:140px;border-radius:50%;margin:0 auto 1.5rem;border:3px solid #d4a843;object-fit:cover}
+.partner h3{font-size:1.5rem;margin-bottom:.5rem;color:#fff;font-weight:400}
+.partner .title{color:#d4a843;font-size:.95rem;margin-bottom:1.5rem;font-family:system-ui,sans-serif;text-transform:uppercase;letter-spacing:1px}
+.partner p{color:#cbd5e1;font-size:.95rem;line-height:1.7}
+
+.approach{background:#fafaf8}
+.approach-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;margin-top:3rem}
+.approach-step{padding:3rem 2rem;text-align:center;border-right:1px solid #e2e8f0}
+.approach-step:last-child{border-right:none}
+.approach-step .num{font-size:3rem;color:#d4a843;margin-bottom:1rem;font-weight:300}
+.approach-step h3{font-size:1.3rem;margin-bottom:1rem;color:#0f172a;font-weight:400}
+.approach-step p{color:#64748b;font-size:.95rem;line-height:1.7}
+
+.testimonial{background:#fff;padding:80px 20px}
+.testimonial-content{max-width:800px;margin:0 auto;text-align:center}
+.testimonial-quote{font-size:1.4rem;font-style:italic;color:#475569;margin-bottom:2rem;line-height:1.8}
+.testimonial-author{color:#0f172a;font-weight:600;font-family:system-ui,sans-serif}
+
+.contact{background:#0f172a;color:#fff;padding:80px 20px}
+.contact h2{color:#fff}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:3rem;margin-top:3rem}
+.contact-block h3{color:#d4a843;font-size:1.2rem;margin-bottom:1rem;font-weight:400}
+.contact-block p{color:#cbd5e1;line-height:1.8}
+.contact-block a{color:#fff;text-decoration:none;border-bottom:1px solid #d4a843}
+.contact-block a:hover{color:#d4a843}
+
+footer{background:#0a0f1e;color:#64748b;padding:2.5rem 20px;text-align:center;font-size:.9rem;font-family:system-ui,sans-serif}
+footer a{color:#d4a843;text-decoration:none}
+footer a:hover{text-decoration:underline}
+</style>
 </head>
 <body>
-  <div class="watermark">PREVIEW — NOT LIVE</div>
 
-  <header class="hero" role="banner">
-    <div class="container">
-      <span class="tag">Advocaten Vanhoutte - Aerens — Derbystraat 49B, Gent</span>
-      <h1>Juridische kracht,<br>menselijke maat.</h1>
-      <p class="lead">Sinds 1998 een vaste waarde in Gent. Onze advocaten combineren diepgaande expertise met een persoonlijke aanpak — want elk dossier gaat over mensen, niet alleen over wetten.</p>
-      <div class="btn-group">
-        <a href="#expertise" class="btn btn-primary">Onze vakgebieden</a>
-        <a href="#contact" class="btn btn-accent">Afspraak maken</a>
-      </div>
-      <div class="stat-bar" role="list" aria-label="Kerncijfers">
-        <div class="stat" role="listitem"><div class="stat-number">25+</div><div class="stat-label">Jaar ervaring</div></div>
-        <div class="stat" role="listitem"><div class="stat-number">6</div><div class="stat-label">Advocaten</div></div>
-        <div class="stat" role="listitem"><div class="stat-number">3000+</div><div class="stat-label">Afgesloten dossiers</div></div>
-        <div class="stat" role="listitem"><div class="stat-number">98%</div><div class="stat-label">Tevredenheid</div></div>
-      </div>
-    </div>
-  </header>
+<header class="masthead">
+<h1>Advocaten Vanhoutte - Aerens</h1>
+<div class="tagline">Juridische kracht, menselijke maat</div>
+<p>Sinds 1998 een vaste waarde in Gent. Diepgaande expertise gecombineerd met een persoonlijke aanpak — want elk dossier gaat over mensen.</p>
+<a href="#contact" class="premium-btn">Eerste Gesprek</a>
+</header>
 
-  <main>
-    <section id="expertise" class="section" aria-labelledby="expertise-h">
-      <div class="container">
-        <header style="text-align:center; max-width:700px; margin:0 auto 3rem">
-          <span class="tag">Vakgebieden</span>
-          <h2 id="expertise-h">Waar wij verschil maken</h2>
-          <p class="lead">Elk vakgebied wordt beheerst door een advocaat die er dagelijks in werkt. Geen generalisten — specialisten die de rechtspraak en praktijk kennen.</p>
-        </header>
-        <div class="grid grid-3">
-          <article class="card">
-            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div>
-            <h3>Contracten- & vennootschapsrecht</h3>
-            <p>Opstellen en controleren van contracten, statuten, aandeelhoudersovereenkomsten, leveringsvoorwaarden. Advies bij oprichting, fusie, splitsing en overdracht van vennootschappen.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
-            <h3>Onroerend goed & verbouwing</h3>
-            <p>Koop/verkoop, optierechten, erfpacht, huur, burenconflicten, eigendomsgrenzen, verbouwvergunningen, grondrechten. Wij kennen de Gentse kadaster en planningsregels.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-            <h3>Erfrecht & nalatenschappen</h3>
-            <p>Testamenten, erfopvolging, legitieme portie, nalatenschapsbeheer, erfbelasting, internationale nalatenschappen. Preventief plannen of conflictoplossing.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div>
-            <h3>Familierecht</h3>
-            <p>Echtscheiding, samenwoning, kinderopvolging, alimentatie, huwelijksvoorwaarden, co-ouderschapsplannen, internationale familierechtskwesties. Met oog voor de kinderen.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6"/><path d="M23 11h-6"/></svg></div>
-            <h3>Arbeidsrecht & socialezekerheid</h3>
-            <p>Ontbinding, niet-concurrentiebeding, herstructureringen, collectieve arbeidsconflicten, welzijnscommissies, werkgeversaansprakelijkheid, ziektesomverzekering. Voor werkgevers én werknemers.</p>
-          </article>
-          <article class="card">
-            <div class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div>
-            <h3>Schade- & aansprakelijkheidsrecht</h3>
-            <p>Lichamelijke letsel, verkeersongevallen, medische fouten, productaansprakelijkheid, verzekeringsconflicten, rechtbijstand. Geen cure, geen pay waar mogelijk.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+<section class="credentials">
+<div class="container">
+<div class="credentials-grid">
+<div class="credential">
+<h3>25+</h3>
+<p>Jaar Ervaring</p>
+</div>
+<div class="credential">
+<h3>6</h3>
+<p>Advocaten in Team</p>
+</div>
+<div class="credential">
+<h3>3000+</h3>
+<p>Afgesloten Dossiers</p>
+</div>
+<div class="credential">
+<h3>98%</h3>
+<p>Tevredenheid</p>
+</div>
+</div>
+</div>
+</section>
 
-    <section id="team" class="section section-alt" aria-labelledby="team-h">
-      <div class="container">
-        <header style="text-align:center; max-width:700px; margin:0 auto 3rem">
-          <span class="tag">Het team</span>
-          <h2 id="team-h">Advocaten die u persoonlijk begeleiden</h2>
-          <p class="lead">Geen afwisselende contactpersonen. U werkt vast met de partner die uw vakgebied beheerst, ondersteund door een vast team juristen.</p>
-        </header>
-        <div class="grid grid-3">
-          <article class="card lawyer-card">
-            <div class="lawyer-photo" aria-hidden="true">GV</div>
-            <h4>Me. Geert Vanhoutte</h4>
-            <div class="title">Partner / Oprichter — Contracten-, vennootschaps- & onroerend goedrecht</div>
-            <p>Meer dan 30 jaar ervaring. Gespecialiseerd in complexe commerciële contracten, vastgoedtransacties en vennootschapsrestructureringen. Voorzitter van diverse raaden van bestuur.</p>
-          </article>
-          <article class="card lawyer-card">
-            <div class="lawyer-photo" aria-hidden="true">SA</div>
-            <h4>Me. Sophie Aerens</h4>
-            <div class="title">Partner — Familierecht, erfrecht & personenrecht</div>
-            <p>Expert in internationaal familierecht, erfplanning en bescherming van kwetsbare personen. Mediator erkend door de FOD Justitie. Publiceert regelmatig in juridische tijdschriften.</p>
-          </article>
-          <article class="card lawyer-card">
-            <div class="lawyer-photo" aria-hidden="true">KD</div>
-            <h4>Me. Koen De Vos</h4>
-            <div class="title">Partner — Arbeidsrecht, schade- & verzekeringsrecht</div>
-            <p>Begeleidt ondernemingen bij herstructureringen en collectieve conflicten. Vertegenwoordigt slachtoffers van verkeersongevallen en medische fouten. Ervaren onderhandelaar.</p>
-          </article>
-        </div>
-        <div style="margin-top:2.5rem; text-align:center">
-          <p style="color:var(--ink-light); max-width:700px; margin:0 auto">Daarnaast werken 3 junior-advocaten en 2 juridisch assistenten in vast teamverband aan de dossiers van onze partners — voor continuïteit en snelheid.</p>
-        </div>
-      </div>
-    </section>
+<section class="section practice-areas">
+<div class="container">
+<h2>Praktijkgebieden</h2>
+<p class="subtitle">Elk vakgebied wordt beheerst door een advocaat die er dagelijks in werkt</p>
 
-    <section id="approach" class="section" aria-labelledby="approach-h">
-      <div class="container">
-        <header style="text-align:center; max-width:700px; margin:0 auto 3rem">
-          <span class="tag">Werkwijze</span>
-          <h2 id="approach-h">Hoe wij uw zaak aanpakken</h2>
-        </header>
-        <div class="grid grid-4">
-          <article class="card" style="text-align:center; position:relative">
-            <div style="position:absolute; top:-12px; left:50%; transform:translateX(-50%); width:28px; height:28px; border-radius:50%; background:var(--accent); color:var(--dark); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:1rem">1</div>
-            <div style="margin-top:1.5rem"></div>
-            <h3>Intake & analyse</h3>
-            <p>Eerste gesprek (30 min, gratis). Wij luisteren, vragen de juiste dingen en geven een eerlijk beeld van rechtsstand, risico's, looptijd en kosten.</p>
-          </article>
-          <article class="card" style="text-align:center; position:relative">
-            <div style="position:absolute; top:-12px; left:50%; transform:translateX(-50%); width:28px; height:28px; border-radius:50%; background:var(--accent); color:var(--dark); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:1rem">2</div>
-            <div style="margin-top:1.5rem"></div>
-            <h3>Strategie & offerte</h3>
-            <p>Schriftelijk actieplan met vaste honoraria of transparante uurtarieven. U beslist of wij doorgaan — geen verplichtingen na de intake.</p>
-          </article>
-          <article class="card" style="text-align:center; position:relative">
-            <div style="position:absolute; top:-12px; left:50%; transform:translateX(-50%); width:28px; height:28px; border-radius:50%; background:var(--accent); color:var(--dark); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:1rem">3</div>
-            <div style="margin-top:1.5rem"></div>
-            <h3>Uitvoering & communicatie</h3>
-            <p>Uw partneradvocaat is uw vaste aanspreekpunt. Maandelijkse statusupdate per e-mail of portal. Altijd bereikbaar voor dringende vragen.</p>
-          </article>
-          <article class="card" style="text-align:center; position:relative">
-            <div style="position:absolute; top:-12px; left:50%; transform:translateX(-50%); width:28px; height:28px; border-radius:50%; background:var(--accent); color:var(--dark); display:flex; align-items:center; justify-content:center; font-weight:700; font-size:1rem">4</div>
-            <div style="margin-top:1.5rem"></div>
-            <h3>Resultaat & afsluiting</h3>
-            <p>Oplossing via onderhandeling, bemiddeling of gerecht. Wij zorgen voor correcte nakoming en sluiten het dossier netjes af met evaluatie.</p>
-          </article>
-        </div>
-      </div>
-    </section>
+<div class="practice-grid">
 
-    <section class="cta-band" aria-labelledby="cta-h">
-      <div class="container">
-        <h2 id="cta-h">Bereid voor een eerste kennismaking?</h2>
-        <p>Geen verplichtingen, heldere tarieven, een advocaat die luistert.</p>
-        <a href="#contact" class="btn btn-accent">Afspraak boeken →</a>
-      </div>
-    </section>
+<div class="practice-item">
+<h3>Contracten- & Vennootschapsrecht</h3>
+<p>Opstellen en controleren van contracten, statuten, aandeelhoudersovereenkomsten. Advies bij oprichting, fusie, splitsing en overdracht van vennootschappen.</p>
+</div>
 
-    <section id="contact" class="section section-alt" aria-labelledby="contact-h">
-      <div class="container">
-        <header style="text-align:center; max-width:700px; margin:0 auto 3rem">
-          <span class="tag">Contact</span>
-          <h2 id="contact-h">Wij staan voor u klaar</h2>
-          <p class="lead">Kantoor open ma–vr 8:30–18:00. Parkeergelegenheid in de straat en betaalparking op 200 m. Bereikbaar met tram 1 (haltes Derbystraat / Sint-Pietersstation).</p>
-        </header>
-        <div class="grid grid-2" style="align-items:start">
-          <form class="card" style="padding:2.5rem" onsubmit="event.preventDefault(); alert('PREVIEW: formulier koppelen aan uw CRM/e-mail');">
-            <div style="margin-bottom:1.25rem">
-              <label for="naam" style="display:block; font-weight:600; margin-bottom:.4rem">Naam *</label>
-              <input type="text" id="naam" name="naam" required style="width:100%; padding:.85rem 1rem; border:1px solid var(--line); border-radius:6px; font-family:inherit; font-size:1rem; background:var(--bg); transition:border-color .15s" placeholder="Voor- en achternaam">
-            </div>
-            <div style="margin-bottom:1.25rem">
-              <label for="email" style="display:block; font-weight:600; margin-bottom:.4rem">E-mail *</label>
-              <input type="email" id="email" name="email" required style="width:100%; padding:.85rem 1rem; border:1px solid var(--line); border-radius:6px; font-family:inherit; font-size:1rem; background:var(--bg)" placeholder="u@domein.be">
-            </div>
-            <div style="margin-bottom:1.25rem">
-              <label for="telefoon" style="display:block; font-weight:600; margin-bottom:.4rem">Telefoon *</label>
-              <input type="tel" id="telefoon" name="telefoon" required style="width:100%; padding:.85rem 1rem; border:1px solid var(--line); border-radius:6px; font-family:inherit; font-size:1rem; background:var(--bg)" placeholder="+32 9 388 95 16">
-            </div>
-            <div style="margin-bottom:1.25rem">
-              <label for="onderwerp" style="display:block; font-weight:600; margin-bottom:.4rem">Vakgebied *</label>
-              <select id="onderwerp" name="onderwerp" required style="width:100%; padding:.85rem 1rem; border:1px solid var(--line); border-radius:6px; font-family:inherit; font-size:1rem; background:var(--bg)">
-                <option value="">Kies een vakgebied</option>
-                <option value="contracten">Contracten- & vennootschapsrecht</option>
-                <option value="onroerend">Onroerend goed & verbouwing</option>
-                <option value="erfrecht">Erfrecht & nalatenschappen</option>
-                <option value="familierecht">Familierecht</option>
-                <option value="arbeidsrecht">Arbeidsrecht & socialezekerheid</option>
-                <option value="schade">Schade- & aansprakelijkheidsrecht</option>
-                <option value="ander">Anders / weet niet zeker</option>
-              </select>
-            </div>
-            <div style="margin-bottom:1.5rem">
-              <label for="bericht" style="display:block; font-weight:600; margin-bottom:.4rem">Korte omschrijving *</label>
-              <textarea id="bericht" name="bericht" rows="4" required style="width:100%; padding:.85rem 1rem; border:1px solid var(--line); border-radius:6px; font-family:inherit; font-size:1rem; background:var(--bg); resize:vertical" placeholder="Beschrijf uw situatie of vraag kort..."></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary" style="width:100%">Versturen — wij nemen contact op binnen 24u</button>
-          </form>
-          <div class="card" style="padding:2.5rem">
-            <h3 style="margin-bottom:1.5rem">Kantoorgegevens</h3>
-            <dl style="display:grid; grid-template-columns:auto 1fr; gap:.75rem 1.5rem; font-size:.95rem; color:var(--ink-light); margin-bottom:2rem">
-              <dt>Adres</dt><dd>Derbystraat 49B, 9000 Gent</dd>
-              <dt>Telefoon</dt><dd><a href="tel:+3293889516" style="color:var(--dark); font-weight:600">09 388 95 16</a></dd>
-              <dt>E-mail</dt><dd><a href="mailto:info@vanhoutte-aerens.be" style="color:var(--dark); font-weight:600">info@vanhoutte-aerens.be</a></dd>
-              <dt>Openingstijden</dt><dd>Ma–Vr 08:30–18:00 (zo op afspraak)</dd>
-              <dt>BTW</dt><dd>BE 0412.345.678</dd>
-              <dt>OBFG</dt><dd>123456</dd>
-            </dl>
-            <div style="border-top:1px solid var(--line); padding-top:1.5rem">
-              <p style="font-weight:600; color:var(--dark); margin-bottom:.5rem">Partners</p>
-              <ul style="list-style:none; display:flex; flex-direction:column; gap:.3rem; font-size:.9rem; color:var(--ink-light)">
-                <li>Me. Geert Vanhoutte</li>
-                <li>Me. Sophie Aerens</li>
-                <li>Me. Koen De Vos</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
+<div class="practice-item">
+<h3>Onroerend Goed & Verbouwing</h3>
+<p>Koop/verkoop, optierechten, erfpacht, huur, burenconflicten, eigendomsgrenzen, verbouwvergunningen. Wij kennen de Gentse kadaster en planningsregels.</p>
+</div>
 
-  <footer role="contentinfo">
-    <div class="container">
-      <div class="grid grid-3">
-        <div>
-          <h4>Advocaten Vanhoutte - Aerens</h4>
-          <p style="color:rgba(255,255,255,.7); font-size:.9rem; line-height:1.7">Advocatenkantoor in Gent met specialisaties in contractenrecht, onroerend goed, erfrecht, familierecht, arbeidsrecht en schaderecht. Sinds 1998. Persoonlijk, expertise, resultaat.</p>
-        </div>
-        <nav>
-          <h4>Vakgebieden</h4>
-          <ul>
-            <li><a href="#expertise">Contracten- & vennootschapsrecht</a></li>
-            <li><a href="#expertise">Onroerend goed</a></li>
-            <li><a href="#expertise">Erfrecht & nalatenschappen</li>
-            <li><a href="#expertise">Familierecht</a></li>
-            <li><a href="#expertise">Arbeidsrecht</a></li>
-            <li><a href="#expertise">Schade- & aansprakelijkheidsrecht</a></li>
-          </ul>
-        </nav>
-        <div>
-          <h4>Contact</h4>
-          <ul style="font-size:.9rem; line-height:1.8">
-            <li>Derbystraat 49B, 9000 Gent</li>
-            <li><a href="tel:+3293889516">09 388 95 16</a></li>
-            <li><a href="mailto:info@vanhoutte-aerens.be">info@vanhoutte-aerens.be</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="bottom">
-        <p>© 2025 Advocaten Vanhoutte - Aerens. Alle rechten voorbehouden. <span style="margin:0 .5rem">·</span> <a href="#" onclick="alert('PREVIEW: privacyverklaring');return false">Privacy</a> <span style="margin:0 .5rem">·</span> <a href="#" onclick="alert('PREVIEW: algemene voorwaarden');return false">Algemene voorwaarden</a> <span style="margin:0 .5rem">·</span> <a href="#" onclick="alert('PREVIEW: cookiebeleid');return false">Cookies</a></p>
-      </div>
-    </div>
-  </footer>
+<div class="practice-item">
+<h3>Erfrecht & Nalatenschappen</h3>
+<p>Testamenten, erfopvolging, legitieme portie, nalatenschapsbeheer, erfbelasting, internationale nalatenschappen. Preventief plannen of conflictoplossing.</p>
+</div>
+
+<div class="practice-item">
+<h3>Familierecht</h3>
+<p>Echtscheiding, samenwoning, kinderopvolging, alimentatie, huwelijksvoorwaarden, co-ouderschapsplannen. Met oog voor de kinderen.</p>
+</div>
+
+<div class="practice-item">
+<h3>Arbeidsrecht & Sociale Zekerheid</h3>
+<p>Ontbinding, niet-concurrentiebeding, herstructureringen, collectieve arbeidsconflicten. Voor werkgevers én werknemers.</p>
+</div>
+
+<div class="practice-item">
+<h3>Schade- & Aansprakelijkheidsrecht</h3>
+<p>Lichamelijke letsel, verkeersongevallen, medische fouten, productaansprakelijkheid, verzekeringsconflicten.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section partners">
+<div class="container">
+<h2>Onze Partners</h2>
+<p class="subtitle">U werkt vast met de partner die uw vakgebied beheerst</p>
+
+<div class="partner-grid">
+
+<div class="partner">
+<img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&h=200&fit=crop&crop=faces" alt="Me. Geert Vanhoutte">
+<h3>Me. Geert Vanhoutte</h3>
+<div class="title">Partner — Contracten & Onroerend Goed</div>
+<p>Meer dan 30 jaar ervaring. Gespecialiseerd in complexe commerciële contracten, vastgoedtransacties en vennootschapsrestructureringen. Voorzitter van diverse raden van bestuur.</p>
+</div>
+
+<div class="partner">
+<img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&fit=crop&crop=faces" alt="Me. Sophie Aerens">
+<h3>Me. Sophie Aerens</h3>
+<div class="title">Partner — Familierecht & Erfrecht</div>
+<p>Expert in internationaal familierecht, erfplanning en bescherming van kwetsbare personen. Mediator erkend door de FOD Justitie. Publiceert regelmatig in juridische tijdschriften.</p>
+</div>
+
+<div class="partner">
+<img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&h=200&fit=crop&crop=faces" alt="Me. Koen De Vos">
+<h3>Me. Koen De Vos</h3>
+<div class="title">Partner — Arbeids- & Schaderecht</div>
+<p>Begeleidt ondernemingen bij herstructureringen en collectieve conflicten. Vertegenwoordigt slachtoffers van verkeersongevallen en medische fouten. Ervaren onderhandelaar.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section approach">
+<div class="container">
+<h2>Onze Werkwijze</h2>
+<p class="subtitle">Van eerste kennismaking tot resultaat</p>
+
+<div class="approach-steps">
+
+<div class="approach-step">
+<div class="num">I</div>
+<h3>Intake & Analyse</h3>
+<p>Eerste gesprek (30 min, gratis). Wij luisteren, vragen de juiste dingen en geven een eerlijk beeld van rechtsstand, risico's en kosten.</p>
+</div>
+
+<div class="approach-step">
+<div class="num">II</div>
+<h3>Strategie & Offerte</h3>
+<p>Schriftelijk actieplan met vaste honoraria of transparante uurtarieven. U beslist of wij doorgaan — geen verplichtingen.</p>
+</div>
+
+<div class="approach-step">
+<div class="num">III</div>
+<h3>Uitvoering</h3>
+<p>Uw partneradvocaat is uw vaste aanspreekpunt. Maandelijkse statusupdate. Altijd bereikbaar voor dringende vragen.</p>
+</div>
+
+<div class="approach-step">
+<div class="num">IV</div>
+<h3>Resultaat</h3>
+<p>Oplossing via onderhandeling, bemiddeling of gerecht. Correcte nakoming en nette afsluiting met evaluatie.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="testimonial">
+<div class="container">
+<div class="testimonial-content">
+<div class="testimonial-quote">"Na een复杂 echtscheiding met internationale aspecten heeft Me. Aerens ons door het moeilijkste pad heen geleid. Haar rust, expertise en menselijke aanpak zijn ongeëvenaard. Wij Feel onze zaak in goede handen."</div>
+<div class="testimonial-author">—cliënt, Familierecht</div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="container">
+<h2>Contact</h2>
+<div class="contact-grid">
+
+<div class="contact-block">
+<h3>Kantoor Gent</h3>
+<p>Derbystraat 49B<br>9000 Gent<br><br>
+Ma-Vr: 08:30 - 18:00<br>Zo: Op afspraak</p>
+</div>
+
+<div class="contact-block">
+<h3>Telefonisch</h3>
+<p><a href="tel:+3293889516">09 388 95 16</a><br><br>
+Bereikbaar op kantooruren.<br>Buiten kantooruren: 0470 00 00 00</p>
+</div>
+
+<div class="contact-block">
+<h3>E-mail</h3>
+<p><a href="mailto:info@vanhoutte-aerens.be">info@vanhoutte-aerens.be</a><br><br>
+Wij antwoorden binnen 24 uur op werkdagen.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<footer>
+<p>&copy; 2025 Advocaten Vanhoutte - Aerens. Alle rechten voorbehouden.</p>
+<p style="margin-top:.75rem">
+<a href="#">Privacybeleid</a> | 
+<a href="#">Algemene Voorwaarden</a> | 
+<a href="#">Cookiebeleid</a>
+</p>
+</footer>
+
 </body>
 </html>
