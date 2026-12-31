@@ -24,6 +24,8 @@ body{font-family:system-ui,-apple-system,sans-serif;color:#1f1f1f;line-height:1.
 .menu-card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.08);transition:.2s}
 .menu-card:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(0,0,0,.12)}
 .menu-card img{width:100%;height:200px;object-fit:cover}
+.menu-card .img-wrap{position:relative}
+.menu-card .img-wrap::after{content:"VOORBEELD";position:absolute;top:10px;right:10px;background:rgba(0,0,0,.65);color:#fff;font-size:.65rem;font-weight:700;letter-spacing:.08em;padding:4px 10px;border-radius:20px}
 .menu-card-body{padding:1.5rem}
 .menu-card h3{font-size:1.3rem;margin-bottom:.5rem;color:#1f1f1f}
 .menu-card .price{font-size:1.5rem;font-weight:700;color:#d63d2b;margin-bottom:.75rem}
@@ -56,10 +58,14 @@ footer a:hover{color:#d63d2b}
 <section class="section" id="menu">
 <div class="container">
 <h2>Populaire Gerechten</h2>
+<div style="background:#fff8e6;border:1px solid #f0d78c;border-radius:8px;padding:14px 18px;margin-bottom:2rem;font-size:.95rem;color:#7a5c00;display:flex;align-items:center;gap:.6rem">
+<span style="font-size:1.2rem">📷</span>
+<span><strong>Preview:</strong> Dit zijn voorbeeldfoto's. De definitieve website krijgt jullie eigen gerechtenfoto's — of ik regel een kleine fotoshoot.</span>
+</div>
 <div class="menu-grid">
 
 <article class="menu-card">
-<img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=250&fit=crop" alt="Iskender Kebab - gesneden vlees op brood">
+<div class="img-wrap"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=250&fit=crop" alt="Iskender Kebab - gesneden vlees op brood"></div>
 <div class="menu-card-body">
 <h3>Iskender Kebab</h3>
 <div class="price">€ 16,50</div>
@@ -69,7 +75,7 @@ footer a:hover{color:#d63d2b}
 </article>
 
 <article class="menu-card">
-<img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?w=400&h=250&fit=crop" alt="Adana Kebap - pittige gehaktspies">
+<div class="img-wrap"><img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?w=400&h=250&fit=crop" alt="Adana Kebap - pittige gehaktspies"></div>
 <div class="menu-card-body">
 <h3>Adana Kebap</h3>
 <div class="price">€ 15,00</div>
@@ -79,7 +85,7 @@ footer a:hover{color:#d63d2b}
 </article>
 
 <article class="menu-card">
-<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=250&fit=crop" alt="Vegetarische Pide - Turkse pizza met groenten">
+<div class="img-wrap"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=250&fit=crop" alt="Vegetarische Pide - Turkse pizza met groenten"></div>
 <div class="menu-card-body">
 <h3>Vegetarische Pide</h3>
 <div class="price">€ 12,50</div>
@@ -89,7 +95,7 @@ footer a:hover{color:#d63d2b}
 </article>
 
 <article class="menu-card">
-<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&h=250&fit=crop" alt="Lahmacun - dun deeg met gehakt">
+<div class="img-wrap"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400&h=250&fit=crop" alt="Lahmacun - dun deeg met gehakt"></div>
 <div class="menu-card-body">
 <h3>Lahmacun (2 stuks)</h3>
 <div class="price">€ 9,00</div>
